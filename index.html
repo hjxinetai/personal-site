@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>胡玖轩 - AI Agent 开发工程师</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+
+<!-- Navigation -->
+<nav class="nav">
+  <a href="index.html" class="nav-logo page-link">HJX.DEV</a>
+  <div class="nav-links">
+    <a href="#about" class="active">关于</a>
+    <a href="#skills">技能</a>
+    <a href="#projects">项目</a>
+    <a href="#experience">经历</a>
+    <a href="pages/interests.html" class="page-link">兴趣</a>
+    <a href="pages/contact.html" class="page-link">联系</a>
+  </div>
+</nav>
+
+<div class="page-wrapper">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        <span id="rotating-text"
+              data-texts='["Open to Work · 2026届应届生","AI Agent · RAG · Multi-Agent","全栈开发 · FastAPI · React","热爱 DJ 音乐 & 技术创新"]'>
+          Open to Work · 2026届应届生
+        </span>
+      </div>
+
+      <h1>胡玖轩</h1>
+      <h2>AI Agent 开发工程师</h2>
+      <p class="hero-desc">
+        专注 RAG 检索增强、多智能体编排与全栈 AI 应用开发。<br>
+        热衷于将大语言模型能力落地为可工程化、可评估、可迭代的 AI 产品。
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">查看项目 ↓</a>
+        <a href="pages/contact.html" class="btn btn-ghost page-link">联系我 →</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-value" data-count="2" data-suffix="+">0</div>
+          <div class="stat-label">AI 项目</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" data-count="90" data-suffix="%">0</div>
+          <div class="stat-label">最高准确率</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" data-count="2" data-suffix="">0</div>
+          <div class="stat-label">段实习经历</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" data-count="10" data-suffix="%">0</div>
+          <div class="stat-label">专业排名前</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-hint-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">About Me</div>
+        <div class="section-title">关于我</div>
+        <div class="section-subtitle">从代码到 AI，从校园到工程落地</div>
+      </div>
+
+      <div class="grid-2">
+        <div class="reveal reveal-delay-1">
+          <p style="font-size:15px;color:var(--text-muted);line-height:1.9;margin-bottom:16px">
+            我是一名专注于 AI Agent 开发的 2026 届本科毕业生，就读于盐城工学院网络工程专业，专业排名前 10%。
+          </p>
+          <p style="font-size:15px;color:var(--text-muted);line-height:1.9;margin-bottom:16px">
+            擅长 RAG 全流程开发——从混合检索（向量 + 知识图谱 + 重排序）、Embedding 选型到 RAGAS 质量评估体系搭建。同时具备 LangGraph 多智能体编排和 FastAPI 全栈开发能力。
+          </p>
+          <p style="font-size:15px;color:var(--text-muted);line-height:1.9">
+            在实习期间独立负责知识库构建、Prompt 优化（准确率从 72% 提升至 90.6%）、自动发票识别系统等多个 AI 应用落地项目。我相信好的 AI 产品 = 强推理 + 可溯源 + 可评估。
+          </p>
+          <div class="mt-6">
+            <a href="pages/interests.html" class="btn btn-ghost btn-sm page-link">了解我的兴趣爱好 →</a>
+          </div>
+        </div>
+
+        <div class="grid-2 reveal reveal-delay-2">
+          <div class="card" style="padding:20px">
+            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px">姓名</div>
+            <div style="font-size:14px;color:var(--text-bright);font-weight:600">胡玖轩</div>
+          </div>
+          <div class="card" style="padding:20px">
+            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px">年龄</div>
+            <div style="font-size:14px;color:var(--text-bright);font-weight:600">21 岁</div>
+          </div>
+          <div class="card" style="padding:20px">
+            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px">学历</div>
+            <div style="font-size:14px;color:var(--text-bright);font-weight:600">本科 · 2026届</div>
+          </div>
+          <div class="card" style="padding:20px">
+            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px">城市</div>
+            <div style="font-size:14px;color:var(--text-bright);font-weight:600">苏州</div>
+          </div>
+          <div class="card" style="padding:20px">
+            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px">方向</div>
+            <div style="font-size:14px;color:var(--text-bright);font-weight:600">AI Agent 开发</div>
+          </div>
+          <div class="card" style="padding:20px">
+            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px">状态</div>
+            <div style="font-size:14px;color:var(--accent);font-weight:600">求职中</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" style="background:var(--bg-secondary)">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Skills</div>
+        <div class="section-title">技术能力</div>
+        <div class="section-subtitle">RAG · Agent 架构 · 全栈开发</div>
+      </div>
+
+      <div class="grid-3">
+        <!-- RAG -->
+        <div class="card card-glow card-tilt skill-card reveal reveal-delay-1">
+          <div class="skill-icon">🔍</div>
+          <h3>RAG 检索增强</h3>
+          <p>掌握 RAG 全流程：混合检索、Chunk 策略、Embedding 模型选型、多模态文档解析与 RAGAS 质量评估体系。</p>
+          <div class="tags">
+            <span class="tag">ChromaDB</span>
+            <span class="tag">LightRAG</span>
+            <span class="tag">Cross-encoder</span>
+            <span class="tag">RAGAS</span>
+            <span class="tag">向量检索</span>
+            <span class="tag">知识图谱</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-label"><span>检索精度</span><span>92%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92%"></div></div>
+          </div>
+        </div>
+
+        <!-- Agent -->
+        <div class="card card-glow card-tilt skill-card reveal reveal-delay-2">
+          <div class="skill-icon">🤖</div>
+          <h3>Agent 架构</h3>
+          <p>熟练使用 LangGraph 与 LangChain 设计多 Agent 编排系统，支持工具动态接入与并行任务执行。</p>
+          <div class="tags">
+            <span class="tag">LangGraph</span>
+            <span class="tag">LangChain</span>
+            <span class="tag">Multi-Agent</span>
+            <span class="tag">工具调用</span>
+            <span class="tag">SSE 流式</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-label"><span>架构设计</span><span>88%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88%"></div></div>
+          </div>
+        </div>
+
+        <!-- Fullstack -->
+        <div class="card card-glow card-tilt skill-card reveal reveal-delay-3">
+          <div class="skill-icon">⚡</div>
+          <h3>全栈开发</h3>
+          <p>Python + FastAPI 后端开发，React 19 / TypeScript 前端开发，PostgreSQL 数据库，Docker 容器化部署。</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">React</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Docker</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-label"><span>工程能力</span><span>85%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Projects</div>
+        <div class="section-title">项目经历</div>
+        <div class="section-subtitle">从 0 到 1 构建 AI 产品</div>
+      </div>
+
+      <!-- Project 1 -->
+      <div class="card card-glow project-card reveal reveal-delay-1" style="margin-bottom:28px;position:relative">
+        <div class="project-number">01</div>
+        <div class="project-header">
+          <div>
+            <h3>混合检索 RAG 知识库问答系统</h3>
+            <div class="tags mt-4">
+              <span class="tag-accent tag">React 19</span>
+              <span class="tag-accent tag">FastAPI</span>
+              <span class="tag-accent tag">PostgreSQL</span>
+              <span class="tag-accent tag">ChromaDB</span>
+              <span class="tag-accent tag">LightRAG</span>
+              <span class="tag-accent tag">Docker</span>
+            </div>
+          </div>
+        </div>
+        <p class="project-desc">
+          一套完整的 RAG 知识库问答系统，采用三范式混合检索架构，结合流式对话与引用溯源，实现高质量、可溯源的智能问答体验。
+        </p>
+        <ul class="project-features">
+          <li>三范式混合检索：向量检索（ChromaDB）→ 知识图谱（LightRAG 实体关系抽取）→ Cross-encoder 重排序，三阶段递进式检索，精度远超单向量 RAG</li>
+          <li>Agent 流式对话与引用溯源：SSE 流式输出推理过程，行内引用溯源，每段回答附带来源文档链接，实现 No hallucination 理念</li>
+          <li>全链路质量评估：在线/离线双通道评估体系，支持 RAGAS 自动评测和手动测试用例，确保检索质量可量化、可迭代优化</li>
+        </ul>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="card card-glow project-card reveal reveal-delay-2" style="position:relative">
+        <div class="project-number">02</div>
+        <div class="project-header">
+          <div>
+            <h3>Vibe-Trading 多智能体金融研究分析系统</h3>
+            <div class="tags mt-4">
+              <span class="tag-accent tag">LangGraph</span>
+              <span class="tag-accent tag">Python</span>
+              <span class="tag-accent tag">Multi-Agent</span>
+              <span class="tag-accent tag">Docker</span>
+            </div>
+          </div>
+        </div>
+        <p class="project-desc">
+          基于 LangGraph 的多智能体金融研究平台，多个专业 Agent 协同工作，自动完成从策略生成到回测验证的完整研究流程。
+        </p>
+        <ul class="project-features">
+          <li>多 Agent 金融研究团队：投资分析、量化研究、加密货币、风险评估等专业 Agent 并行获取实时市场数据</li>
+          <li>数据真实可溯源：支持多市场回测，LLM 只负责推理和决策，实现数据 0 幻觉</li>
+          <li>工具集成：支持外部工具动态接入，利用因子、tools、skills 多种形式获取数据</li>
+          <li>完整工程化：Docker 容器化部署，SSE 流式输出，LLM 供应商灵活切换</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience" style="background:var(--bg-secondary)">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Experience</div>
+        <div class="section-title">实习经历</div>
+        <div class="section-subtitle">从校园到企业，AI 工程化实践</div>
+      </div>
+
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <h3>苏州金木黎想有限公司</h3>
+          <div class="meta">Dify 开发实习生 · 2026.02 - 2026.05</div>
+          <ul class="timeline-desc">
+            <li>参与 Agent 领域 AI 系统研发，负责知识库构建与 RAG 检索流程设计</li>
+            <li>优化 Prompt 策略，将问答准确率从 72% 提升至 90.6%</li>
+            <li>使用 n8n 和 OpenClaw 流程研发，负责知识库构建与工作流设计</li>
+          </ul>
+        </div>
+        <div class="timeline-item">
+          <h3>宏基隆程有限公司</h3>
+          <div class="meta">AI 应用开发实习生 · 2025.07 - 2025.11</div>
+          <ul class="timeline-desc">
+            <li>参与 Dify、n8n 流程研发，负责知识库构建与工作流设计</li>
+            <li>搭建自动发票识别系统，实现 OCR 自动识别并写入飞书表格</li>
+            <li>针对 API 接口频繁失效的问题，自主搭建内部工具解决</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="section-header reveal mt-8">
+        <div class="section-label">Education</div>
+        <div class="section-title">教育经历</div>
+      </div>
+
+      <div class="card edu-card reveal">
+        <div class="edu-icon">🎓</div>
+        <div>
+          <h3>盐城工学院</h3>
+          <div class="meta">网络工程（本科） · 2022.09 - 2026.07 · 专业排名前 10%</div>
+          <p>校级三等奖学金 · 挑战杯校级三等奖 · 泰迪杯数据挖掘挑战赛优秀奖</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section id="cta" style="text-align:center;padding:80px 48px">
+    <div class="container reveal">
+      <h2 style="font-size:28px;font-weight:800;color:var(--text-bright);margin-bottom:12px">
+        对我的项目感兴趣？
+      </h2>
+      <p style="font-size:15px;color:var(--text-muted);margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto">
+        我正在寻找 AI Agent 开发工程师的全职机会，欢迎联系我进一步沟通。
+      </p>
+      <div style="display:flex;gap:16px;justify-content:center">
+        <a href="pages/contact.html" class="btn btn-primary page-link">联系我 →</a>
+        <a href="pages/interests.html" class="btn btn-ghost page-link">了解我的兴趣 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>© 2026 胡玖轩 · Built with Claude AI + ❤️</p>
+      <div class="footer-links">
+        <a href="pages/interests.html" class="page-link">兴趣爱好</a>
+        <a href="pages/contact.html" class="page-link">联系方式</a>
+        <a href="https://github.com/jijiSam" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/particles.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
